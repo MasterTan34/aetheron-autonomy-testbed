@@ -1,0 +1,29 @@
+{
+  "name": "aetheron-autonomy-testbed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aetheron Engineering adaptive product-based test environment and UAV autonomy suite: derive requirements, generate virtual stress tests, lay out a test-stand sensor kit and run a digital-twin mission with fault injection.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check": "bun run scripts/testbed-check.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.2.5",
+    "@fontsource-variable/space-grotesk": "^5.2.5",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

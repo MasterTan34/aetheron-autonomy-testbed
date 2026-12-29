@@ -1,0 +1,5 @@
+node_modules/
+dist-testbed/
+*.tmp
+.env
+.DS_Store

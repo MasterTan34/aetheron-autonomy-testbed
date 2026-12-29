@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+  <title id="title">Aetheron Engineering — Orbital A, mono</title>
+  <desc id="desc">Single-colour midnight navy version of the Orbital A mark for one-colour print and embossing.</desc>
+  <ellipse cx="80" cy="82" rx="72" ry="24" transform="rotate(-28 80 82)" fill="none" stroke="#101D32" stroke-width="5"/>
+  <circle cx="143.2" cy="48.4" r="4.6" fill="#101D32"/>
+  <path d="M80 20 L64 20 L20 132 L42 132 L80 39 Z" fill="#101D32"/>
+  <path d="M80 20 L96 20 L140 132 L118 132 L80 39 Z" fill="#101D32"/>
+  <rect x="60" y="82" width="40" height="11" fill="#101D32"/>
+</svg>
