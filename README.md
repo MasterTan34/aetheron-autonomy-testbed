@@ -2,6 +2,8 @@
 
 A standalone browser tool for early-stage UAV test planning. Enter a product specification and the tool derives the requirements, generates virtual stress tests, lays out a test-stand sensor kit with a Phase 2 budget, and runs a digital-twin mission with fault injection. Download the whole study as a Markdown R&D report.
 
+**Live tool:** https://mastertan34.github.io/aetheron-autonomy-testbed/
+
 ## Capabilities
 
 - **Product tab:** Enter airframe class (multirotor, fixed-wing or hybrid VTOL), propulsion type (electric, hybrid or gas), motor count, MTOW, payload, thrust per motor, propeller, battery, cruise speed, endurance target, wind, site temperature, site altitude and mission profile. The tab shows derived requirements and pass / watch / fail checks: thrust-to-weight at site density, actuator-disc hover or cruise power, endurance, peak pack current, disk loading, winding temperature against the insulation limit, tilt in rated wind, payload fraction and stall margin.
@@ -26,7 +28,7 @@ bun run preview    # preview the production build
 
 ## Deployment
 
-Every push to `main` runs `.github/workflows/deploy.yml`. The workflow installs dependencies, runs the type check and engine checks, builds the tool, adds an `index.html` entry, and publishes `dist-testbed/` to GitHub Pages. GitHub Pages must be enabled for the repository (a private repository needs a plan that allows Pages; otherwise make the repository public or host the `dist-testbed/` folder on any static host). The build uses relative asset paths, so the same build works from any subfolder.
+Every push to `main` runs `.github/workflows/deploy.yml`. The workflow installs dependencies, runs the type check and engine checks, builds the tool, adds an `index.html` entry, and publishes `dist-testbed/` to GitHub Pages (source: GitHub Actions). The build uses relative asset paths, so the same build also works from any subfolder or static host.
 
 ## Research basis
 
